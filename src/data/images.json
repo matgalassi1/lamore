@@ -104,22 +104,21 @@
   },
   "debutante": {
     "file": "debutante.jpg",
-    "width": 1800,
-    "height": 2250,
-    "widths": [
-      480,
-      800,
-      1200,
-      1800
-    ]
-  },
-  "festa-colecao-01": {
-    "file": "festa-colecao-01.jpg",
     "width": 607,
     "height": 911,
     "widths": [
       480,
       607
+    ]
+  },
+  "festa-colecao-01": {
+    "file": "festa-colecao-01.jpg",
+    "width": 914,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      914
     ]
   },
   "festa-colecao-02": {
@@ -169,13 +168,12 @@
   },
   "festa": {
     "file": "festa.jpg",
-    "width": 1800,
-    "height": 2584,
+    "width": 1179,
+    "height": 1568,
     "widths": [
       480,
       800,
-      1200,
-      1800
+      1179
     ]
   },
   "formatura": {

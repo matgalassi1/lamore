@@ -13,8 +13,6 @@ pelas fotos reais do ateliê antes de publicar, mantendo os mesmos nomes de arqu
 | casal.jpg | 1777843 | https://www.pexels.com/photo/1777843/ |
 | terno-noivo.jpg | 10419774 | https://www.pexels.com/photo/10419774/ |
 | terno-padrinho.jpg | 11055558 | https://www.pexels.com/photo/11055558/ |
-| festa.jpg | 19250302 | https://www.pexels.com/photo/19250302/ |
-| debutante.jpg | 31482000 | https://www.pexels.com/photo/31482000/ |
 | formatura.jpg | 2259997 | https://www.pexels.com/photo/2259997/ |
 | galeria-07.jpg | 17963307 | https://www.pexels.com/photo/17963307/ |
 | acessorio-noiva-brinco.jpg | 6835477 | https://www.pexels.com/photo/6835477/ |

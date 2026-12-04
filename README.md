@@ -33,11 +33,12 @@ do Instagram e o adesivo dos prints.
 | `noiva-golden-hour.jpg` | Coleções, Noivas, galeria | ✅ real (print) |
 | `acessorio-clutch-pink.jpg` / `acessorio-clutch-lilas.jpg` | Coleções, Acessórios | ✅ real (print) |
 | `noiva-veu.jpg`, `noiva-costas-pb.jpg`, `casal.jpg`, `vestido-detalhe-cauda.jpg` | Noivas, Ternos, Manifesto, galeria | 🔁 referência (Pexels) |
-| `terno-noivo.jpg`, `terno-padrinho.jpg`, `formatura.jpg`, `festa.jpg`, `debutante.jpg` | Coleções, Ternos | 🔁 referência (Pexels) |
+| `terno-noivo.jpg`, `terno-padrinho.jpg`, `formatura.jpg` | Coleções, Ternos | 🔁 referência (Pexels) |
+| `festa.jpg`, `debutante.jpg` | Coleções | ⚠️ enviadas pelo cliente em 04/12 (antigas em `docs/img/originais/`) |
 | `galeria-07.jpg` | Galeria | 🔁 referência (Pexels) |
 | `acessorio-noiva-brinco.jpg`, `acessorio-noiva-penteado.jpg` | Acessórios (destaque) | 🔁 referência (Pexels) |
 | `noiva-colecao-01.jpg` … `03.jpg` | Noivas → "A coleção" | ✅ real (baixa resolução; 01 trocado em 04/12; a anterior está em `docs/img/originais/noiva-colecao-01-antiga.jpg`) |
-| `festa-colecao-01.jpg` … `06.jpg` | Festa (`src/sections/festa.html`) | ⚠️ enviadas pelo cliente (~607×911 px; antigas em `docs/img/originais/festa-antiga/`) |
+| `festa-colecao-01.jpg` … `06.jpg` | Festa (`src/sections/festa.html`) | ⚠️ enviadas pelo cliente (~607×911 px; antigas em `docs/img/originais/festa-antiga/`; 01 trocado em 04/12, a verde está em `docs/img/originais/festa-colecao-01-verde.jpg`) |
 | `terno-{preto,bege,azul,cinza}-0N.jpg` | Ternos → "Ternos por cor" (abas) | ⚠️ enviadas pelo cliente (confirmar direito de uso) |
 | `acessorio-colecao-01.jpg` … `05.jpg` | Acessórios → "A coleção" | ✅ real (recortadas, textos e relógio removidos; originais em `docs/img/originais/`) |
 
