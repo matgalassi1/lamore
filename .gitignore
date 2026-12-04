@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.Zone.Identifier
+*:Zone.Identifier
+.DS_Store
+docs/referencias/
+lamore-docs.zip
+dist-preview/
+.netlify/

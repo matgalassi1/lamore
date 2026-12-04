@@ -1,0 +1,52 @@
+/* Wordmark L'AMORE em HTML/CSS: nítido em qualquer tamanho.
+   Controle o tamanho com font-size no .wordmark (1em = altura de "L'AMORE"). */
+.wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  font-size: 3rem;
+  user-select: none;
+}
+.wordmark__top {
+  display: flex;
+  align-items: center;
+  gap: .18em;
+  width: 62%;
+  margin-bottom: -.2em;
+  position: relative;
+  z-index: 1;
+}
+.wordmark__rule {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--ouro-400));
+  opacity: .7;
+  transform: translateY(.12em);
+}
+.wordmark__rule:last-child { background: linear-gradient(270deg, transparent, var(--ouro-400)); }
+.wordmark__script {
+  font-family: var(--f-script);
+  font-size: .5em;
+  padding: .1em .15em .15em;
+  line-height: 1.1;
+}
+.wordmark__name {
+  font-family: var(--f-display);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1em;
+  letter-spacing: .01em;
+  line-height: 1.04;
+  padding-inline: .04em;
+}
+.wordmark__by {
+  font-family: var(--f-sans);
+  font-weight: 400;
+  font-size: .155em;
+  letter-spacing: .32em;
+  margin-right: -.32em; /* compensa o tracking da última letra */
+  margin-top: .55em;
+  color: var(--ouro-400);
+  white-space: nowrap;
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>L'amore Ateliê by Manu Barbosa | Aluguel de Vestidos de Noiva e Ternos</title>
+  <meta name="description" content="Aluguel de vestidos de noiva de grifes internacionais e ternos para noivos, padrinhos e formandos. Vestidos de festa, debutantes e acessórios. Atendimento exclusivo com hora marcada." />
+  <meta name="theme-color" content="#4A0B18" />
+  <link rel="canonical" href="%SITE_URL%/" /><!-- PREENCHER: domínio (variável SITE_URL no build) -->
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="L'amore Ateliê by Manu Barbosa" />
+  <meta property="og:title" content="L'amore Ateliê by Manu Barbosa | Aluguel de Vestidos de Noiva e Ternos" />
+  <meta property="og:description" content="Vestidos de noiva de grifes internacionais e ternos para o seu casamento ou formatura. Agende sua prova." />
+  <meta property="og:image" content="%SITE_URL%/og.jpg" /><!-- PREENCHER: domínio (variável SITE_URL no build) -->
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <script>
+    // Estados iniciais de animação só com JS. Se o módulo principal não subir em 6s, mostra tudo.
+    !function (d) {
+      var c = d.documentElement.classList;
+      c.add('js');
+      c.add(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduce' : 'motion');
+      try { if (sessionStorage.getItem('lamore-intro')) c.add('intro-seen'); } catch (e) {}
+      setTimeout(function () { if (!window.__lamore) { c.remove('js', 'motion', 'reduce'); } }, 6000);
+    }(document);
+  </script>
+  <script type="module" src="/src/main.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "L'amore Ateliê by Manu Barbosa",
+    "description": "Aluguel de vestidos de noiva de grifes internacionais, ternos para noivos, padrinhos e formandos, vestidos de festa, debutantes e acessórios.",
+    "url": "%SITE_URL%/",
+    "image": "%SITE_URL%/og.jpg",
+    "telephone": "+55-19-99699-3993",
+    "priceRange": "$$",
+    "sameAs": ["https://instagram.com/lamorebymanubarbosa"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Gen. Osório, 497 - Centro",
+      "addressLocality": "Amparo",
+      "addressRegion": "SP",
+      "postalCode": "13900-380",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "11:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "13:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <x-include src="preloader"></x-include>
+  <x-include src="header"></x-include>
+
+  <main id="conteudo">
+    <x-include src="hero"></x-include>
+    <x-include src="marquee"></x-include>
+    <x-include src="manifesto"></x-include>
+    <x-include src="colecoes"></x-include>
+    <x-include src="noivas"></x-include>
+    <x-include src="ternos"></x-include>
+    <x-include src="festa"></x-include>
+    <x-include src="processo"></x-include>
+    <x-include src="acessorios"></x-include>
+    <x-include src="galeria"></x-include>
+    <x-include src="visite"></x-include>
+    <x-include src="cta"></x-include>
+  </main>
+
+  <x-include src="footer"></x-include>
+  <x-include src="globais"></x-include>
+</body>
+</html>

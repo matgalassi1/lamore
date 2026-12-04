@@ -1,0 +1,39 @@
+<header class="header" data-header>
+  <div class="header__inner">
+    <a class="header__logo" href="#topo">
+      <x-include src="wordmark"></x-include>
+    </a>
+    <nav class="header__nav" aria-label="Principal">
+      <ul role="list">
+        <li><a class="nav-link" href="#noivas">Noivas</a></li>
+        <li><a class="nav-link" href="#ternos">Ternos</a></li>
+        <li><a class="nav-link" href="#festa">Festa</a></li>
+        <li><a class="nav-link" href="#acessorios">Acessórios</a></li>
+        <li><a class="nav-link" href="#atelie">O Ateliê</a></li>
+        <li><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--outline btn--sm header__cta" href="{{wa:geral}}" target="_blank" rel="noopener">Agendar prova</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <span class="burger__bar"></span><span class="burger__bar"></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu surface-bordo" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="menu__ramo" aria-hidden="true"><x-include src="orn-ramo"></x-include></div>
+  <nav class="menu__nav" aria-label="Menu móvel">
+    <ul role="list">
+      <li><a class="menu__link" href="#noivas"><span>Noivas</span></a></li>
+      <li><a class="menu__link" href="#ternos"><span>Ternos</span></a></li>
+      <li><a class="menu__link" href="#festa"><span>Festa</span></a></li>
+      <li><a class="menu__link" href="#acessorios"><span>Acessórios</span></a></li>
+      <li><a class="menu__link" href="#atelie"><span>O Ateliê</span></a></li>
+      <li><a class="menu__link" href="#contato"><span>Contato</span></a></li>
+    </ul>
+  </nav>
+  <div class="menu__foot">
+    <a class="btn btn--gold" href="{{wa:geral}}" target="_blank" rel="noopener">Agendar minha prova</a>
+    <a class="label menu__ig" href="https://instagram.com/lamorebymanubarbosa" target="_blank" rel="noopener"><x-include src="ico-instagram"></x-include>@lamorebymanubarbosa</a>
+  </div>
+</div>

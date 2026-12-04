@@ -1,0 +1,244 @@
+/* ==========================================================================
+   Base: corpo, superfícies, grid, tipografia, arcos e placeholders
+   ========================================================================== */
+html {
+  color-scheme: light;
+  scroll-behavior: auto; /* o Lenis cuida da suavidade */
+  background: var(--bordo-800);
+}
+
+body {
+  font-family: var(--f-sans);
+  font-weight: 300;
+  font-size: var(--fs-body);
+  color: var(--tinta);
+  background: var(--marfim);
+  overflow-x: clip;
+}
+html { overflow-x: clip; }
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: clip; }
+
+::selection { background: var(--ouro-400); color: var(--bordo-900); }
+
+/* Foco visível: anel dourado */
+:focus-visible {
+  outline: 2px solid var(--ouro-400);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+.skip-link {
+  position: fixed; top: 1rem; left: 1rem; z-index: 200;
+  padding: .75rem 1.25rem;
+  background: var(--ouro-400); color: var(--bordo-900);
+  font-size: var(--fs-label); letter-spacing: var(--ls-label); text-transform: uppercase;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Superfícies: seções bordô (risca + grão) e marfim
+   -------------------------------------------------------------------------- */
+.section { position: relative; padding-block: var(--section-y); isolation: isolate; overflow-x: clip; }
+
+.surface-bordo {
+  --fg: var(--marfim);
+  --fg-soft: color-mix(in srgb, var(--marfim) 78%, transparent);
+  --line: color-mix(in srgb, var(--ouro-400) 45%, transparent);
+  color: var(--fg);
+  background-color: var(--bordo-800);
+  background-image: var(--risca);
+}
+.surface-bordo-deep { background-color: var(--bordo-900); }
+
+.surface-bordo::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: var(--grao);
+  opacity: .04;
+  mix-blend-mode: overlay;
+}
+
+/* Costura entre seções: o topo (padding vazio) de cada seção degrada a partir
+   da cor da anterior, então bordô ↔ marfim nunca tem corte seco e o texto
+   de cada seção fica sempre sobre a sua própria cor. */
+:is(.surface-marfim, .pin-spacer) + .surface-bordo::after,
+:is(.surface-bordo, .pin-spacer) + .surface-marfim::after,
+.surface-bordo:not(.surface-bordo-deep) + .surface-bordo-deep::after,
+.surface-marfim + .pin-spacer > .surface-bordo::after {
+  content: ''; position: absolute; inset: 0 0 auto; z-index: -1; pointer-events: none;
+  height: var(--seam-h, clamp(56px, 2rem + 6vw, 140px));
+  background: linear-gradient(to bottom,
+    var(--seam-from) 0%,
+    color-mix(in srgb, var(--seam-from) 74%, transparent) 22%,
+    color-mix(in srgb, var(--seam-from) 42%, transparent) 48%,
+    color-mix(in srgb, var(--seam-from) 14%, transparent) 76%,
+    transparent 100%);
+}
+.colecoes { --seam-h: 48px; }
+:is(.surface-marfim, .pin-spacer) + .surface-bordo,
+.surface-marfim + .pin-spacer > .surface-bordo { --seam-from: var(--marfim); }
+:is(.surface-bordo, .pin-spacer) + .surface-marfim { --seam-from: var(--bordo-800); }
+.surface-bordo:not(.surface-bordo-deep) + .surface-bordo-deep { --seam-from: var(--bordo-800); }
+/* A seção fixada (coleções) é bordô: o que vem depois dela degrada do bordô */
+.pin-spacer + .surface-marfim { --seam-from: var(--bordo-800); }
+
+.surface-marfim {
+  --fg: var(--tinta);
+  --fg-soft: color-mix(in srgb, var(--tinta) 72%, transparent);
+  --line: var(--areia);
+  color: var(--fg);
+  background-color: var(--marfim);
+}
+
+/* --------------------------------------------------------------------------
+   Container + grid de 12 colunas
+   -------------------------------------------------------------------------- */
+.container {
+  width: min(100% - 2 * var(--gutter), var(--max));
+  margin-inline: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--col-gap);
+}
+
+/* --------------------------------------------------------------------------
+   Tipografia
+   -------------------------------------------------------------------------- */
+.display {
+  font-family: var(--f-display);
+  font-weight: 400;
+  font-optical-sizing: auto;
+  letter-spacing: -.005em;
+  line-height: 1.02;
+}
+.display--caps { text-transform: uppercase; letter-spacing: var(--ls-display); }
+
+.h-hero { font-size: var(--fs-hero); }
+.h1 { font-size: var(--fs-h1); }
+.h2 { font-size: var(--fs-h2); }
+.h3 { font-size: var(--fs-h3); }
+.lead { font-family: var(--f-display); font-size: var(--fs-lead); line-height: 1.3; }
+
+.label {
+  font-family: var(--f-sans);
+  font-weight: 400;
+  font-size: var(--fs-label);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+/* Script: no máximo 1 palavra por seção */
+.script {
+  font-family: var(--f-script);
+  font-weight: 400;
+  font-style: normal;
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1;
+  font-size: 1.18em;
+  padding-inline: .06em .12em; /* evita corte das hastes no background-clip */
+}
+
+/* Gradiente dourado metálico */
+.gold-text {
+  background-image: var(--gradiente-ouro);
+  background-size: 220% 100%;
+  background-position: 0% 50%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-soft { color: var(--fg-soft); }
+
+/* --------------------------------------------------------------------------
+   Moldura em arco com filete dourado deslocado (moldura dupla)
+   <div class="arch"> <x-img …> </div>
+   -------------------------------------------------------------------------- */
+.arch {
+  position: relative;
+  border-radius: var(--arch);
+  isolation: isolate;
+}
+.arch__media {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+  background: var(--champanhe);
+}
+.arch__media > .pic,
+.arch__media > .img-ph {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+.arch__media > .pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.arch::after {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * var(--frame-offset)) calc(-1 * var(--frame-offset)) var(--frame-offset) var(--frame-offset);
+  border: 1px solid var(--ouro-400);
+  border-bottom: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: -1;
+  opacity: var(--frame-o, .8);
+}
+.arch--frame-left::after {
+  inset: calc(-1 * var(--frame-offset)) var(--frame-offset) var(--frame-offset) calc(-1 * var(--frame-offset));
+}
+
+/* Fotos vindas de prints do Instagram: recorta a barra de música no topo e o
+   adesivo do rodapé. Remova a classe quando o original chegar.
+   (A escala fica no <picture>; o <img> fica livre para as animações de zoom.) */
+.crop-ig > .pic { transform: scale(1.24); transform-origin: 50% 18%; }
+
+/* --------------------------------------------------------------------------
+   Placeholder de imagem (enquanto a foto não chega)
+   -------------------------------------------------------------------------- */
+.img-ph {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background:
+    var(--risca),
+    linear-gradient(160deg, var(--champanhe) 0%, var(--areia) 100%);
+  color: color-mix(in srgb, var(--tinta) 55%, transparent);
+}
+.img-ph span {
+  font-family: var(--f-sans);
+  font-size: .72rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  padding: .5em 1em;
+  border: 1px solid color-mix(in srgb, var(--tinta) 18%, transparent);
+}
+
+.pic { display: block; }
+.pic img { width: 100%; height: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}

@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Estados iniciais de animação: só valem com JS ativo (.js) e
+   movimento permitido (.motion). Sem JS, tudo fica visível.
+   ========================================================================== */
+/* Desktop: revelações completas (máscaras, cortinas, traços) */
+@media (min-width: 769px) {
+  .motion [data-anim='fade'],
+  .motion [data-anim='fade-up'],
+  .motion [data-anim='pop'],
+  .motion [data-anim='stagger'] > *,
+  .motion [data-anim='cards'] > * { opacity: 0; }
+
+  .motion [data-anim='lines'],
+  .motion [data-anim='draw'],
+  .motion [data-anim='write'],
+  .motion [data-hero] { visibility: hidden; }
+
+  .motion [data-anim='arch'] { --frame-o: 0; }
+  .motion [data-anim='arch'] .arch__media { clip-path: inset(100% 0 0 0); }
+
+  .motion .footer__giant span { transform: translateY(100%); }
+  .motion .curtain { display: block; }
+}
+
+/* Celular: tudo vira um fade curto (leve e rápido) */
+@media (max-width: 768px) {
+  .motion [data-anim]:not([data-anim='draw']),
+  .motion [data-hero] { opacity: 0; }
+}
+
+/* Marquee em CSS puro no celular */
+.marquee.is-css .marquee__track { animation: marquee 48s linear infinite; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* reduced-motion: só fades curtos (0,3s), feitos pelo JS */
+.reduce [data-anim],
+.reduce [data-hero] { opacity: 0; }
+
+/* Linhas do SplitText com máscara: folga para hastes do script e itálicos */
+.split-line-mask { padding: .12em .14em .16em; margin: -.12em -.14em -.16em; }
+
+
+@media (prefers-reduced-motion: reduce) {
+  .wa-float::after, .scroll-cue__dot { animation: none; }
+  .col-card__veil, .col-card__img img, .gal__item img, .sheen, .suit-card { transition-duration: .01s !important; }
+}

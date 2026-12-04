@@ -1,0 +1,29 @@
+<section id="topo" class="hero section surface-bordo" data-bg="bordo" aria-labelledby="hero-title">
+  <canvas class="hero__dust" aria-hidden="true"></canvas>
+  <div class="container hero__grid">
+    <div class="hero__text" data-hero-text>
+      <p class="label hero__label" data-hero="fade">Aluguel de noivas, ternos e festas</p>
+      <h1 id="hero-title" class="display h-hero hero__title" data-hero="title">Onde o seu<br><span class="script gold-text hero__sim">sim</span> ganha<br>forma</h1>
+      <p class="hero__sub" data-hero="fade">Vestidos de noiva de grifes internacionais e ternos para o seu casamento ou formatura.</p>
+      <div class="hero__ctas" data-hero="fade">
+        <a class="btn btn--gold" href="{{wa:geral}}" target="_blank" rel="noopener" data-magnetic>Agendar minha prova</a>
+        <a class="link-arrow" href="#colecoes">Ver coleções <x-include src="ico-seta"></x-include></a>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="arch hero__arch" data-hero="arch">
+        <div class="arch__media" data-hero-img>
+          <!-- Foto de referência (Pexels). Trocar pela foto real mantendo o nome hero-noiva.jpg -->
+          <x-img name="hero-noiva" alt="Noiva de cabelos longos e robe de renda, segurando um buquê de lírios e eucalipto" sizes="(min-width: 769px) 34vw, (min-width: 500px) 420px, 86vw" position="62% 30%" eager></x-img>
+        </div>
+        <svg class="arch-frame" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1"/></svg>
+      </div>
+      <div class="hero__ramo" data-hero="ramo"><x-include src="orn-ramo"></x-include></div>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#atelie" aria-label="Rolar para o conteúdo">
+    <span class="scroll-cue__line"><span class="scroll-cue__dot"></span></span>
+  </a>
+</section>

@@ -1,0 +1,480 @@
+{
+  "acessorio-clutch-lilas": {
+    "file": "acessorio-clutch-lilas.jpg",
+    "width": 472,
+    "height": 690,
+    "widths": [
+      472
+    ]
+  },
+  "acessorio-clutch-pink": {
+    "file": "acessorio-clutch-pink.jpg",
+    "width": 437,
+    "height": 688,
+    "widths": [
+      437
+    ]
+  },
+  "acessorio-clutch-prata": {
+    "file": "acessorio-clutch-prata.jpg",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      480,
+      640
+    ]
+  },
+  "acessorio-colecao-01": {
+    "file": "acessorio-colecao-01.jpg",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      480,
+      640
+    ]
+  },
+  "acessorio-colecao-02": {
+    "file": "acessorio-colecao-02.jpg",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      480,
+      640
+    ]
+  },
+  "acessorio-colecao-03": {
+    "file": "acessorio-colecao-03.jpg",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      480,
+      640
+    ]
+  },
+  "acessorio-colecao-04": {
+    "file": "acessorio-colecao-04.jpg",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      480,
+      640
+    ]
+  },
+  "acessorio-colecao-05": {
+    "file": "acessorio-colecao-05.jpg",
+    "width": 640,
+    "height": 853,
+    "widths": [
+      480,
+      640
+    ]
+  },
+  "acessorio-noiva-brinco": {
+    "file": "acessorio-noiva-brinco.jpg",
+    "width": 1800,
+    "height": 2700,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "acessorio-noiva-penteado": {
+    "file": "acessorio-noiva-penteado.jpg",
+    "width": 1800,
+    "height": 2700,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "casal": {
+    "file": "casal.jpg",
+    "width": 1800,
+    "height": 2696,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "debutante": {
+    "file": "debutante.jpg",
+    "width": 1800,
+    "height": 2250,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "festa-colecao-01": {
+    "file": "festa-colecao-01.jpg",
+    "width": 607,
+    "height": 911,
+    "widths": [
+      480,
+      607
+    ]
+  },
+  "festa-colecao-02": {
+    "file": "festa-colecao-02.jpg",
+    "width": 607,
+    "height": 911,
+    "widths": [
+      480,
+      607
+    ]
+  },
+  "festa-colecao-03": {
+    "file": "festa-colecao-03.jpg",
+    "width": 607,
+    "height": 911,
+    "widths": [
+      480,
+      607
+    ]
+  },
+  "festa-colecao-04": {
+    "file": "festa-colecao-04.jpg",
+    "width": 607,
+    "height": 911,
+    "widths": [
+      480,
+      607
+    ]
+  },
+  "festa-colecao-05": {
+    "file": "festa-colecao-05.jpg",
+    "width": 683,
+    "height": 911,
+    "widths": [
+      480,
+      683
+    ]
+  },
+  "festa-colecao-06": {
+    "file": "festa-colecao-06.jpg",
+    "width": 608,
+    "height": 911,
+    "widths": [
+      480,
+      608
+    ]
+  },
+  "festa": {
+    "file": "festa.jpg",
+    "width": 1800,
+    "height": 2584,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "formatura": {
+    "file": "formatura.jpg",
+    "width": 1800,
+    "height": 2824,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "galeria-07": {
+    "file": "galeria-07.jpg",
+    "width": 1800,
+    "height": 2700,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "hero-noiva": {
+    "file": "hero-noiva.jpg",
+    "width": 1800,
+    "height": 2700,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "logo": {
+    "file": "logo.png"
+  },
+  "noiva-colecao-01": {
+    "file": "noiva-colecao-01.jpg",
+    "width": 721,
+    "height": 1280,
+    "widths": [
+      480,
+      721
+    ]
+  },
+  "noiva-colecao-02": {
+    "file": "noiva-colecao-02.jpg",
+    "width": 900,
+    "height": 1600,
+    "widths": [
+      480,
+      800,
+      900
+    ]
+  },
+  "noiva-colecao-03": {
+    "file": "noiva-colecao-03.jpg",
+    "width": 640,
+    "height": 1138,
+    "widths": [
+      480,
+      640
+    ]
+  },
+  "noiva-costas-pb": {
+    "file": "noiva-costas-pb.jpg",
+    "width": 1800,
+    "height": 2250,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "noiva-generica": {
+    "file": "noiva-generica.jpg",
+    "width": 1800,
+    "height": 2697,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "noiva-golden-hour": {
+    "file": "noiva-golden-hour.jpg",
+    "width": 450,
+    "height": 745,
+    "widths": [
+      450
+    ]
+  },
+  "noiva-renda": {
+    "file": "noiva-renda.jpg",
+    "width": 475,
+    "height": 752,
+    "widths": [
+      475
+    ]
+  },
+  "noiva-veu": {
+    "file": "noiva-veu.jpg",
+    "width": 1800,
+    "height": 2697,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "terno-azul-01": {
+    "file": "terno-azul-01.jpg",
+    "width": 720,
+    "height": 1080,
+    "widths": [
+      480,
+      720
+    ]
+  },
+  "terno-azul-02": {
+    "file": "terno-azul-02.jpg",
+    "width": 1280,
+    "height": 1920,
+    "widths": [
+      480,
+      800,
+      1200,
+      1280
+    ]
+  },
+  "terno-azul-03": {
+    "file": "terno-azul-03.jpg",
+    "width": 980,
+    "height": 1280,
+    "widths": [
+      480,
+      800,
+      980
+    ]
+  },
+  "terno-azul-04": {
+    "file": "terno-azul-04.jpg",
+    "width": 793,
+    "height": 1280,
+    "widths": [
+      480,
+      793
+    ]
+  },
+  "terno-azul-05": {
+    "file": "terno-azul-05.jpg",
+    "width": 1206,
+    "height": 1185,
+    "widths": [
+      480,
+      800,
+      1200,
+      1206
+    ]
+  },
+  "terno-bege-01": {
+    "file": "terno-bege-01.jpg",
+    "width": 1568,
+    "height": 2352,
+    "widths": [
+      480,
+      800,
+      1200,
+      1568
+    ]
+  },
+  "terno-bege-02": {
+    "file": "terno-bege-02.jpg",
+    "width": 563,
+    "height": 673,
+    "widths": [
+      480,
+      563
+    ]
+  },
+  "terno-cinza-01": {
+    "file": "terno-cinza-01.jpg",
+    "width": 864,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      864
+    ]
+  },
+  "terno-cinza-02": {
+    "file": "terno-cinza-02.jpg",
+    "width": 736,
+    "height": 1104,
+    "widths": [
+      480,
+      736
+    ]
+  },
+  "terno-cinza-03": {
+    "file": "terno-cinza-03.jpg",
+    "width": 1036,
+    "height": 1280,
+    "widths": [
+      480,
+      800,
+      1036
+    ]
+  },
+  "terno-noivo": {
+    "file": "terno-noivo.jpg",
+    "width": 1800,
+    "height": 2696,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "terno-padrinho": {
+    "file": "terno-padrinho.jpg",
+    "width": 1800,
+    "height": 2700,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  },
+  "terno-preto-01": {
+    "file": "terno-preto-01.jpg",
+    "width": 474,
+    "height": 662,
+    "widths": [
+      474
+    ]
+  },
+  "terno-preto-02": {
+    "file": "terno-preto-02.jpg",
+    "width": 749,
+    "height": 999,
+    "widths": [
+      480,
+      749
+    ]
+  },
+  "terno-preto-03": {
+    "file": "terno-preto-03.jpg",
+    "width": 500,
+    "height": 780,
+    "widths": [
+      480,
+      500
+    ]
+  },
+  "terno-preto-04": {
+    "file": "terno-preto-04.jpg",
+    "width": 792,
+    "height": 1280,
+    "widths": [
+      480,
+      792
+    ]
+  },
+  "terno-vinho-01": {
+    "file": "terno-vinho-01.jpg",
+    "width": 540,
+    "height": 1100,
+    "widths": [
+      480,
+      540
+    ]
+  },
+  "terno-vinho-02": {
+    "file": "terno-vinho-02.jpg",
+    "width": 864,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      864
+    ]
+  },
+  "vestido-detalhe-cauda": {
+    "file": "vestido-detalhe-cauda.jpg",
+    "width": 1800,
+    "height": 2700,
+    "widths": [
+      480,
+      800,
+      1200,
+      1800
+    ]
+  }
+}
